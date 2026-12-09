@@ -1,0 +1,9 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The curated public metadata tables, screening records, typed overlap relations,
+and control-isolation logs under `data/` are released under the Creative Commons
+Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/).
+
+Controlled-access cohort molecular and individual-level clinical data remain
+governed by their respective host Data Access Committees (GSA-Human, EGA, dbGaP);
+LTRA distributes public metadata only.

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use the LTRA database, curated metadata tables, or portal code, please cite this resource."
+title: "LTRA: a multi-source clinical database for primary lung cancer treatment research"
+version: "1.0.0"
+date-released: "2026-12-09"
+url: "https://ltra.zhishanc204.eu.org/"
+repository-code: "https://github.com/sandy9707/LTRA"
+license: MIT
+authors:
+  - alias: "LTRA Contributors"
+keywords:
+  - lung cancer
+  - clinical treatment cohorts
+  - multi-source database
+  - clinical metadata provenance
+  - patient overlap
+  - FAIR data

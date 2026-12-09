@@ -1,0 +1,1 @@
+{"uid":"CBIOPORTAL:luad_broad","fields":["PFS_MONTHS"],"n":1,"samples":[{"id":"STUDY_CLINICAL_ATTRIBUTE","ctrl":false,"a":{"PFS_MONTHS":"AVAILABLE_IN_CBIOPORTAL_API"}}]}

@@ -1,0 +1,1 @@
+{"uid":"GEO:GSE150972","fields":["genotype","sample_source_name_ch1","sample_title","tissue","treatment"],"n":1,"samples":[{"id":"GSM4563187","ctrl":false,"a":{"sample_title":"P01","sample_source_name_ch1":"FFPE tumor tissue","genotype":"EGFR mutant","tissue":"lung tumor tissue","treatment":"treated with anti-PD-1"}}]}

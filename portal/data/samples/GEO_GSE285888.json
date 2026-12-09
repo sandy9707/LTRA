@@ -1,0 +1,1 @@
+{"uid":"GEO:GSE285888","fields":["sample_source_name_ch1","sample_title","subject status","tissue"],"n":1,"samples":[{"id":"GSM8712033","ctrl":false,"a":{"sample_title":"scRNA-seq on PBMC from NSCLC patients prior to treatment with ICIs","sample_source_name_ch1":"PBMC","tissue":"PBMC","subject status":"NSCLC patient"}}]}

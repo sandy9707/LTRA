@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lung Treatment Resource Atlas (LTRA): a cross-repository pre-modeling provenance database cataloging 323 primary lung cancer clinical cohorts across 12 repositories with clinical metadata governance, overlap detection, and interactive molecular and survival analysis.">
+  <meta name="theme-color" content="#144a43">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Lung Treatment Resource Atlas (LTRA)</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23144a43'/%3E%3Cpath d='M7 10h18M7 16h13M7 22h8' stroke='%23e2c285' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/ltra.css">
+  <script defer src="assets/ltra-stats.js"></script>
+  <script defer src="assets/ltra-charts.js"></script>
+  <script defer src="assets/ltra-app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap mast">
+      <a class="brand" href="#overview" aria-label="Lung Treatment Resource Atlas Home">
+        <svg class="brand-mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="3" rx="1.2" fill="#e2c285"/>
+          <rect x="2" y="10.5" width="15" height="3" rx="1.2" fill="#e2c285"/>
+          <rect x="2" y="17" width="10" height="3" rx="1.2" fill="#e2c285"/>
+        </svg>
+        <span class="brand-text">Lung Treatment Resource Atlas</span>
+        <span class="brand-abbr">LTRA</span>
+      </a>
+      <nav id="nav" class="main-nav" aria-label="Primary navigation"></nav>
+      <button type="button" id="lang-toggle" class="lang-btn" aria-label="Switch language">中文</button>
+    </div>
+  </header>
+
+  <main id="app" class="wrap" tabindex="-1">
+    <div class="loading-shell" role="status" aria-live="polite">
+      <div class="skeleton-bar sk-title"></div>
+      <div class="skeleton-bar sk-sub"></div>
+      <div class="skeleton-grid">
+        <div class="skeleton-box"></div>
+        <div class="skeleton-box"></div>
+        <div class="skeleton-box"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <div class="foot-left">
+        <strong>Lung Treatment Resource Atlas (LTRA)</strong>
+        <span id="foot-summary">323 Primary Lung Cancer Clinical Cohorts · 12 Repositories · Public FAIR Metadata</span>
+      </div>
+      <div class="foot-links">
+        <a href="#downloads" id="foot-dl">Downloads &amp; Methods</a>
+        <a href="#screening" id="foot-scr">Screening &amp; Audits</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="chart-tooltip" class="chart-tooltip" role="tooltip" hidden></div>
+</body>
+</html>

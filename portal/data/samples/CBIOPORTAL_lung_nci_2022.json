@@ -1,0 +1,1 @@
+{"uid":"CBIOPORTAL:lung_nci_2022","fields":["OS_MONTHS","OS_STATUS"],"n":1,"samples":[{"id":"STUDY_CLINICAL_ATTRIBUTE","ctrl":false,"a":{"OS_MONTHS":"AVAILABLE_IN_CBIOPORTAL_API","OS_STATUS":"AVAILABLE_IN_CBIOPORTAL_API"}}]}

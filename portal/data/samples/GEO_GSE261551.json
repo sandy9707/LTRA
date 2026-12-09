@@ -1,0 +1,1 @@
+{"uid":"GEO:GSE261551","fields":["cell type","sample_source_name_ch1","sample_title","tissue"],"n":1,"samples":[{"id":"GSM8146597","ctrl":false,"a":{"sample_title":"Lung biopsy, primary tumor site, for molecular profiling NGS","sample_source_name_ch1":"Lung biopsy, Rt lower lobe","tissue":"Lung biopsy, Rt lower lobe","cell type":"carcinoma with choriocarcinoma features"}}]}

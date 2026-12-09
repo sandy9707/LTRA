@@ -1,0 +1,1 @@
+{"uid":"CBIOPORTAL:msk_chord_2024","fields":["OS_MONTHS","OS_STATUS","PRIOR_MED_TO_MSK"],"n":2,"samples":[{"id":"STUDY_CLINICAL_ATTRIBUTE","ctrl":false,"a":{"OS_MONTHS":"AVAILABLE_IN_CBIOPORTAL_API","OS_STATUS":"AVAILABLE_IN_CBIOPORTAL_API"}},{"id":"STUDY_SCHEMA","ctrl":false,"a":{"PRIOR_MED_TO_MSK":"Prior Treatment to MSK (NLP) | patientAttribute=true"}}]}
