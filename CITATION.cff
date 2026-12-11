@@ -7,7 +7,27 @@ url: "https://ltra.zhishanc204.eu.org/"
 repository-code: "https://github.com/sandy9707/LTRA"
 license: MIT
 authors:
-  - alias: "LTRA Contributors"
+  - family-names: "Huang"
+    given-names: "Tai"
+    orcid: "https://orcid.org/0009-0008-1559-3474"
+    email: "sandy970701@gmail.com"
+    affiliation: "School of Management, Shanxi Medical University, Taiyuan, China; Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China"
+  - family-names: "Hou"
+    given-names: "Kai"
+    email: "15536387374@163.com"
+    affiliation: "School of Management, Shanxi Medical University, Taiyuan, China; Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China"
+  - family-names: "Liu"
+    given-names: "Ge-Liang"
+    email: "sx_liugeliang@163.com"
+    affiliation: "School of Management, Shanxi Medical University, Taiyuan, China; Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China"
+  - family-names: "Feng"
+    given-names: "Qing"
+    email: "anna160601@qq.com"
+    affiliation: "School of Management, Shanxi Medical University, Taiyuan, China; Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China"
+  - family-names: "He"
+    given-names: "Peifeng"
+    email: "hepeifeng2006@126.com"
+    affiliation: "School of Management, Shanxi Medical University, Taiyuan, China; Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China"
 keywords:
   - lung cancer
   - clinical treatment cohorts
