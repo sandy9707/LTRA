@@ -46,7 +46,7 @@ Individual-level molecular and clinical data for the 66 DAC-controlled cohorts (
 2. Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China
 
 ## Funding
-This work was supported by the National Natural Science Foundation of China (Grant No. 72474125) and the Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support. The funders had no role in study design, data collection, data analysis, data interpretation, or writing of the manuscript.
+This work was supported by the National Natural Science Foundation of China (Grant No. 72474125) and the Shanxi Key Laboratory Project (Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support; Grant No. 202504010931026). The funders had no role in study design, data collection, data analysis, data interpretation, or writing of the manuscript.
 
 ## Citation
 If you use LTRA, its curated FAIR tables, or the portal codebase, please cite the accompanying manuscript (see [`CITATION.cff`](CITATION.cff)):

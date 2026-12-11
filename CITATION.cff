@@ -6,6 +6,7 @@ date-released: "2026-12-09"
 url: "https://ltra.zhishanc204.eu.org/"
 repository-code: "https://github.com/sandy9707/LTRA"
 license: MIT
+abstract: "Lung Treatment Resource Atlas (LTRA) catalogs 323 primary human lung cancer clinical treatment cohorts across 12 public and controlled-access repositories with verbatim clinical metadata, overlap graphs, control isolation logs, and reproducible portal case studies. Supported by NSFC Grant No. 72474125 and Shanxi Key Laboratory Project (Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support; Grant No. 202504010931026)."
 authors:
   - family-names: "Huang"
     given-names: "Tai"
