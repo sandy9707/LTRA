@@ -29,7 +29,7 @@ BM11_PATH = PROJ / "2026-12-07_v43_内容十轮终极闭环与复审工作区/01
 BM64_PATH = PROJ / "2026-12-06_v36_内容三轮完善与复审工作区/01_分析脚本与基准结果/v6_4_benchmark_results.json"
 CBIO_PATH = PROJ / "2026-12-06_v40_内容七轮完善与复审工作区/01_分析脚本与基准结果/v68_cbio_23_canonical_lung_single_source.json"
 
-WORK = PROJ / "2026-12-07_portal_v611_LTRA完整公网门户升级"
+WORK = Path(os.environ.get("LTRA_WORK_DIR", str(Path(__file__).resolve().parents[1])))
 CACHE = WORK / "cache"
 SITE = WORK / "site"
 DATA_DIR = SITE / "data"

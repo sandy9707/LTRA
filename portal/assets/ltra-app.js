@@ -356,7 +356,7 @@
       stream: {
         wos_literature: 'WOS 全量文献系统筛查',
         prior_geo_pool: '既有 GEO 队列基线池',
-        lostdb_catalog: 'LOSTdb 原始目录逐行对账',
+        lostdb_catalog: '外部目录覆盖核验（LOSTdb）',
         direct_portal_audit: '跨仓储官方门户直查'
       },
       scrDec: {
@@ -651,13 +651,13 @@
 
       <section class="panel" style="background:var(--rail)">
         <div class="panel-head" style="margin-bottom:0.4rem">
-          <h3>${bi('Scope Boundary & Relationship to Multi-Omics Analysis Portals (e.g., LOSTdb)', '功能定位与多组学分析门户（如 LOSTdb）的边界说明')}</h3>
-          <a class="btn sm" href="#downloads">${bi('Full feature comparison →', '查看完整功能对比 →')}</a>
+          <h3>${bi('Portal Scope & Pre-Modeling Capabilities', '门户定位与建模前核查能力')}</h3>
+          <a class="btn sm" href="#downloads">${bi('Capability modules & FAIR files →', '查看功能模块与公开下载 →')}</a>
         </div>
         <p class="lead-note" style="margin-bottom:0">
           ${bi(
-            'LTRA covers cross-repository cohort provenance (323 cohorts across 12 repositories), verbatim clinical metadata governance (151,278 rows), patient overlap and control isolation audits, plus interactive expression boxplots, Kaplan-Meier / Cox survival curves, multi-gene heatmaps, volcano differential tests, and cross-cohort gene-metadata scans across 10 verified transcriptomic cohorts (50 thoracic-oncology genes). Somatic MAF Oncoprint/Mutmap plots, single-cell UMAP viewers, NMF subtyping, and PDB/DrugnomeAI drug-target scoring are outside LTRA\'s pre-modeling provenance scope and are not simulated.',
-            'LTRA 专注建模前跨仓储队列溯源（12 个仓储 323 个队列）、151,278 条样本级原始临床元数据治理、患者重叠与非临床对照隔离核查，并在 10 个矩阵核验转录组队列（50 个肺癌核心基因）上提供箱线图、Kaplan-Meier/Cox 生存曲线、多基因热图、火山图差异分析及跨队列基因-临床关联扫描。体细胞 MAF 突变瀑布图（Oncoprint/Mutmap）、单细胞 UMAP 降维图、NMF 亚型聚类及 PDB/DrugnomeAI 药物靶点评分不在本库数据范围内，因此不作模拟展示。'
+            'LTRA provides cross-repository cohort provenance across 323 primary lung cancer cohorts (12 repositories), 151,278 verbatim sample-level clinical metadata records, explicit patient-overlap and within-cohort control-isolation audits, and interactive bulk transcriptomic exploration (expression boxplots, Kaplan-Meier / Cox survival curves, multi-gene heatmaps, volcano differential tests, and cross-cohort gene-metadata scans) across 10 matrix-verified cohorts.',
+            'LTRA 面向原发性肺癌临床研究提供跨 12 个公共与受控仓储的 323 个队列溯源、151,278 条样本级原始临床元数据、患者跨库重叠与队列内非临床对照隔离核查，并在 10 个矩阵核验转录组队列上支持基因表达箱线图、Kaplan-Meier / Cox 生存曲线、多基因热图、差异火山图与跨队列基因-临床关联扫描。'
           )}
         </p>
       </section>
@@ -2870,7 +2870,7 @@ print(chemo |> select(resource_uid, verified_human_lung_clinical_records, non_cl
       </section>
 
       <section class="section-block panel">
-        <h2 style="margin-bottom:0.65rem">${bi('Non-Circular External Recall & Scope Benchmarks', '非循环外部召回与广度对账基准')}</h2>
+        <h2 style="margin-bottom:0.65rem">${bi('Independent External Recall & Coverage Benchmarks', '独立外部召回与覆盖范围基准')}</h2>
         <div class="table-wrap">
           <table class="data-table">
             <thead><tr>
@@ -2985,7 +2985,7 @@ print(chemo |> select(resource_uid, verified_human_lung_clinical_records, non_cl
   }
 
   // =========================================================================
-  // VIEW 6: DOWNLOADS, GLOSSARY, LOSTdb COMPARISON & CITATION
+  // VIEW 6: DOWNLOADS, GLOSSARY, PORTAL MODULES & CITATION
   // =========================================================================
   function renderDownloads(app) {
     const files = [
@@ -2995,20 +2995,18 @@ print(chemo |> select(resource_uid, verified_human_lung_clinical_records, non_cl
       ['ltra_control_isolation_53.tsv', bi('Within-Cohort Control Isolation Log', '队列内非临床对照隔离日志'), bi('53 cohorts documenting 1,475 isolated controls/blanks (1,458 biological + 17 NTC)', '53 个队列共 1,475 条隔离对照样本明细')],
       ['ltra_matrix_registry_28.tsv', bi('Matrix SHA-256 Verification Registry', '分子矩阵 SHA-256 校验注册表'), bi('28 cohorts / 29 locally verified molecular matrices with dimensions & SHA-256 hashes', '28 队列 / 29 份本地校验矩阵维度、缺失率与 SHA-256 指纹')],
       ['ltra_screening_ledger_2318.tsv', bi('Full Candidate Screening Ledger', '全量候选筛选决策账本'), bi('All 2,318 conserved screening decisions across 4 discovery streams', '4 大检索渠道全部 2,318 条候选记录的纳排与暂挂理由')],
-      ['ltra_lostdb_reconciliation_295.tsv', bi('LOSTdb 295-Row Complete Reconciliation', 'LOSTdb 295 行完整逐行对账表'), bi('Mutually exclusive audit of 232 human + 63 non-human rows from Luo et al. (2025)', '对标 Luo 等（2025）232 个人源行与 63 个非人源行的逐行核验')]
+      ['ltra_lostdb_reconciliation_295.tsv', bi('External Catalog Cross-Check vs LOSTdb (295 Rows)', '外部资源目录覆盖核验表（LOSTdb, 2025）'), bi('Cross-check of 232 human and 63 non-human entries in Luo et al. (2025), corresponding to Supplementary Table S3B', '针对 LOSTdb（Luo et al., 2025）232 个人源条目与 63 个非人源条目的跨库交叉核验（对应论文附表 S3B）')]
     ];
 
     const scopeRows = [
-      [bi('Overview & Distribution Charts', '全局概览与统计图表'), bi('Supported (Repository × Access, 2002–2026 Shift, 8-Domain Cliff, Histology × Treatment, Omics)', '已完整实现（仓储权限、时间演进、就绪断崖、组织学×治疗、模态覆盖）'), 'open'],
-      [bi('Multi-Facet Cohort Browser & Verbatim Metadata', '多维队列检索与原始临床元数据'), bi('Supported & Extended (323 cohorts across 12 repositories + 151,278 verbatim rows)', '已实现并大幅扩展（12 仓储 323 队列 + 151,278 条样本级逐字记录）'), 'open'],
-      [bi('Gene Expression Boxplot (Wilcoxon / Kruskal–Wallis)', '基因表达箱线图与非参数检验'), bi('Supported (10 verified cohorts × 50 thoracic-oncology genes, normal-control toggle)', '已完整实现（10 个核验队列 × 50 肺癌核心基因，支持正常肺隔离开关）'), 'open'],
-      [bi('Kaplan–Meier & Cox PH Survival Analysis', 'Kaplan–Meier 与 Cox 生存分析'), bi('Supported (5 survival cohorts, gene cutpoints & clinical strata, split-key & normal-mixing live demos)', '已完整实现（5 个生存队列，支持基因切点/临床分组及键分裂/混正常肺实时演示）'), 'open'],
-      [bi('Multi-Gene Heatmap & Differential Volcano', '多基因热图与差异表达火山图'), bi('Supported (Row z-score heatmap with clinical track + Welch t-test BH-FDR volcano)', '已完整实现（临床注释条 Z-Score 热图 + Welch/BH-FDR 差异火山图）'), 'open'],
-      [bi('Cross-Cohort Gene–Metadata Scan', '跨队列基因-临床关联扫描'), bi('Supported (Tumor vs Normal, log2 Cox HR, Therapy Response/Progression dot plot)', '已完整实现（肿瘤vs正常、跨队列生存风险、疗效/进展气泡图）'), 'open'],
-      [bi('Metadata–Metadata Association Tool', '临床元数据两两关联工具'), bi('Supported (Catalog-wide 323-cohort χ² + Within-cohort 212-cohort χ² / Kruskal–Wallis)', '已完整实现（全库 323 队列卡方热图 + 212 开放队列原始字段检验）'), 'open'],
-      [bi('Patient Overlap, Control Isolation & Split-Key Audits', '患者重叠去重、对照隔离与键分裂核查'), bi('LTRA-Unique Core Capability (12×12 MSK deduplicator, 112 edges, 53 control logs, 5 benchmarks)', 'LTRA 独有核心能力（12×12 MSK 去重、112 关联边、53 对照日志、5 项基准）'), 'matrix'],
-      [bi('Somatic MAF Mutmap / Oncoprint & scRNA UMAP / NMF', '体细胞 MAF 突变瀑布图与单细胞 UMAP/NMF'), bi('Out of Scope (LTRA focuses on pre-modeling provenance & bulk transcriptomic verification; not simulated)', '不在本库范围（LTRA 聚焦建模前溯源与转录组核验，不虚构未收录组学）'), 'warn'],
-      [bi('DrugnomeAI / PDB Mol* / DGIdb Target-Drug Scoring', 'DrugnomeAI / PDB 3D 结构 / 药物靶点评分'), bi('Out of Scope (Requires external structural/druggability pipelines outside clinical provenance audit)', '不在本库范围（属外部结构药理预测管线，非临床溯源元数据范畴）'), 'warn']
+      [bi('Overview & Distribution Charts', '全局概览与分布统计'), bi('Repository × Access tier, 2002–2026 trajectory, 8-domain readiness profile, histology × treatment, and omics coverage.', '覆盖 12 仓储权限分层、2002–2026 时间演进、8 域临床就绪度、组织学×治疗分布及组学模态。'), 'open'],
+      [bi('Multi-Facet Cohort Browser & Verbatim Metadata', '多维队列检索与样本级原始临床元数据'), bi('323 primary lung cancer cohorts across 12 repositories with 151,278 verbatim sample-level clinical records.', '涵盖 12 个仓储 323 个原发肺癌队列与 151,278 条样本级逐字临床元数据。'), 'open'],
+      [bi('Gene Expression Boxplot (Wilcoxon / Kruskal–Wallis)', '基因表达箱线图与非参数检验'), bi('10 matrix-verified cohorts × 50 thoracic-oncology genes with explicit normal-lung control isolation toggle.', '支持 10 个矩阵核验队列 × 50 肺癌核心基因，内置正常肺/癌旁对照隔离开关。'), 'open'],
+      [bi('Kaplan–Meier & Cox PH Survival Analysis', 'Kaplan–Meier 与 Cox 生存分析'), bi('5 survival cohorts with gene cutpoints, clinical strata, and interactive split-key / normal-mixing diagnostics.', '支持 5 个生存队列的基因切点、临床分层及键分裂/对照混入实时诊断。'), 'open'],
+      [bi('Multi-Gene Heatmap & Differential Volcano', '多基因热图与差异表达火山图'), bi('Row z-score heatmap with clinical annotation tracks and Welch t-test BH-FDR differential volcano plots.', '支持临床注释条 Z-Score 热图与 Welch 检验 BH-FDR 差异火山图。'), 'open'],
+      [bi('Cross-Cohort Gene–Metadata Scan', '跨队列基因-临床关联扫描'), bi('Tumor vs normal contrasts, cross-cohort log2 Cox HR, and therapy response/progression summary dot plots.', '支持跨队列肿瘤对照差异、生存风险比及治疗疗效/进展关联扫描。'), 'open'],
+      [bi('Metadata–Metadata Association Explorer', '临床元数据两两关联探索'), bi('Catalog-wide 323-cohort χ² associations and within-cohort 212-cohort χ² / Kruskal–Wallis tests.', '支持全库 323 队列卡方热图与 212 个开放队列样本级原始字段关联检验。'), 'open'],
+      [bi('Patient Overlap, Control Isolation & Split-Key Provenance Engine', '患者跨库去重、对照隔离与键分裂溯源引擎'), bi('12×12 MSK cohort deduplicator, 112 typed provenance edges, 53 within-cohort control logs, and 5 pre-modeling benchmarks.', '提供 12×12 MSK 患者重叠去重器、112 条类型化关系边、53 份对照隔离日志及 5 项建模前基准。'), 'matrix']
     ];
 
     const citation = `Lung Treatment Resource Atlas (LTRA): A cross-repository pre-modeling provenance database for primary human lung cancer clinical cohorts (323 cohorts across 12 repositories). Available at: https://ltra.zhishanc204.eu.org/`;
@@ -3016,7 +3014,7 @@ print(chemo |> select(resource_uid, verified_human_lung_clinical_records, non_cl
     app.innerHTML = `
       <section class="page-head">
         <div>
-          <h1>${bi('FAIR Downloads, Methods & Scope Comparison', 'FAIR 公开下载、方法学与功能边界')}</h1>
+          <h1>${bi('FAIR Downloads, Counting Glossary & Portal Modules', 'FAIR 公开下载、计数定义与功能模块')}</h1>
           <p>${bi(
             'All public flat files are distributed under transparent versioning with zero controlled-access patient-level leakage.',
             '所有公开平面文件均以标准 TSV/JSON 格式提供，严格隔离受控访问个体数据。'
@@ -3063,16 +3061,16 @@ print(chemo |> select(resource_uid, verified_human_lung_clinical_records, non_cl
       </section>
 
       <section class="section-block panel">
-        <h2 style="margin-bottom:0.7rem">${bi('Transparent Feature Comparison vs LOSTdb (Luo et al., BMC Bioinformatics 2025)', '与原始文献在线数据库（LOSTdb, 2025）的逐项功能对账')}</h2>
+        <h2 style="margin-bottom:0.7rem">${bi('Portal Capability Modules', '门户核心功能模块总览')}</h2>
         <div class="table-wrap">
           <table class="data-table">
             <thead><tr>
-              <th>${bi('Capability Module', '功能模块')}</th>
-              <th>${bi('LTRA Portal Status & Scope', 'LTRA 门户实现状态与边界')}</th>
+              <th>${bi('Module', '功能模块')}</th>
+              <th>${bi('Coverage & Analytical Capabilities', '覆盖范围与分析能力')}</th>
             </tr></thead>
             <tbody>${scopeRows.map(([m, d, cls]) => `<tr>
               <td><strong>${esc(m)}</strong></td>
-              <td><span class="pill ${cls}" style="margin-right:0.45rem">${cls === 'open' ? bi('Implemented', '已实现') : (cls === 'matrix' ? bi('LTRA Unique', 'LTRA 独有') : bi('Out of Scope', '非本库范围'))}</span>${esc(d)}</td>
+              <td><span class="pill ${cls}" style="margin-right:0.45rem">${cls === 'matrix' ? bi('Provenance Core', '核心溯源') : bi('Core Module', '基础模块')}</span>${esc(d)}</td>
             </tr>`).join('')}</tbody>
           </table>
         </div>
