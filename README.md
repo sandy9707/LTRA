@@ -39,7 +39,8 @@ Individual-level molecular and clinical data for the 66 DAC-controlled cohorts (
 - **Kai Hou**<sup>1,2</sup> (`15536387374@163.com`)
 - **Ge-Liang Liu**<sup>1,2</sup> (`sx_liugeliang@163.com`)
 - **Qing Feng**<sup>1,2</sup> (`anna160601@qq.com`)
-- **Peifeng He\***<sup>1,2</sup> (`hepeifeng2006@126.com`, corresponding author)
+- **Yang Wang\***<sup>1,2</sup> (`wy15200099003@163.com`, co-corresponding author)
+- **Peifeng He\***<sup>1,2</sup> (ORCID: [0000-0002-3742-6983](https://orcid.org/0000-0002-3742-6983); `hepeifeng2006@126.com`, co-corresponding author)
 
 **Affiliations:**
 1. School of Management, Shanxi Medical University, Taiyuan, China
@@ -51,4 +52,4 @@ This work was supported by the National Natural Science Foundation of China (Gra
 ## Citation
 If you use LTRA, its curated FAIR tables, or the portal codebase, please cite the accompanying manuscript (see [`CITATION.cff`](CITATION.cff)):
 
-> Huang T, Hou K, Liu GL, Feng Q, He P. LTRA: a multi-source clinical database for primary lung cancer treatment research. *Briefings in Bioinformatics* (manuscript submitted, 2026). Portal: https://ltra.zhishanc204.eu.org/; Code & FAIR tables: https://github.com/sandy9707/LTRA (release v1.0.0).
+> Huang T, Hou K, Liu GL, Feng Q, Wang Y\*, He P\*. LTRA: a multi-source clinical database for primary lung cancer treatment research (manuscript under review, 2027). Portal: https://ltra.zhishanc204.eu.org/; Code & FAIR tables: https://github.com/sandy9707/LTRA (release v1.0.0).

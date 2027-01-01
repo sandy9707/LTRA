@@ -25,8 +25,13 @@ authors:
     given-names: "Qing"
     email: "anna160601@qq.com"
     affiliation: "School of Management, Shanxi Medical University, Taiyuan, China; Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China"
+  - family-names: "Wang"
+    given-names: "Yang"
+    email: "wy15200099003@163.com"
+    affiliation: "School of Management, Shanxi Medical University, Taiyuan, China; Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China"
   - family-names: "He"
     given-names: "Peifeng"
+    orcid: "https://orcid.org/0000-0002-3742-6983"
     email: "hepeifeng2006@126.com"
     affiliation: "School of Management, Shanxi Medical University, Taiyuan, China; Shanxi Key Laboratory of AI-Enhanced Clinical Decision Support, Shanxi Medical University, Taiyuan, China"
 keywords:
